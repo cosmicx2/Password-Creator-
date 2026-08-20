@@ -1,6 +1,9 @@
 import tkinter as tk
 import random, string
 
+
+
+
 def generate_password():
     chars = "".join([
         string.ascii_uppercase if opts["UPPERCASE LETTERS"].get() else "",
